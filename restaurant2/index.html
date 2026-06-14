@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+The Natu Food
+</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+🍽 THE NATU FOOD
+</div>
+
+<ul class="nav-links">
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+<li>
+<a href="#menu">Menu</a>
+</li>
+
+<li>
+<a href="#gallery">Gallery</a>
+</li>
+
+<li>
+<a href="#reviews">Reviews</a>
+</li>
+
+<li>
+<a href="#contact">Contact</a>
+</li>
+
+</ul>
+
+<div class="cart-btn"
+onclick="toggleCart()">
+
+🛒
+<span id="cartCount">
+0
+</span>
+
+</div>
+
+</nav>
+
+</header>
+
+<section
+class="hero"
+id="home">
+
+<div class="hero-content">
+
+<h1>
+THE NATU FOOD
+</h1>
+
+<p>
+Authentic South Indian Restaurant
+</p>
+
+<a href="#menu"
+class="btn">
+
+Order Food
+
+</a>
+
+<a href="tel:8184894591"
+class="btn-outline">
+
+Call Now
+
+</a>
+
+</div>
+
+</section>
+
+<section
+class="features">
+
+<div class="feature">
+
+🍛
+
+<h3>
+Fresh Food
+</h3>
+
+</div>
+
+<div class="feature">
+
+🚚
+
+<h3>
+Fast Delivery
+</h3>
+
+</div>
+
+<div class="feature">
+
+👨‍👩‍👧‍👦
+
+<h3>
+Family Dining
+</h3>
+
+</div>
+
+</section>
+
+<section
+id="menu">
+
+<h2 class="title">
+Popular Menu
+</h2>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="chicken.jpg">
+
+<h3>
+Chicken Biryani
+</h3>
+
+<p>
+₹150
+</p>
+
+<button
+onclick="addToCart('Chicken Biryani',150)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+<div class="menu-card">
+
+<img src="c65.jpg">
+
+<h3>
+Chicken 65
+</h3>
+
+<p>
+₹130
+</p>
+
+<button
+onclick="addToCart('Chicken 65',130)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+<div class="menu-card">
+
+<img src="op.jpg">
+
+<h3>
+Apollo Fish
+</h3>
+
+<p>
+₹180
+</p>
+
+<button
+onclick="addToCart('Apollo Fish',180)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+id="gallery">
+
+<h2 class="title">
+Gallery
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9">
+
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+
+</div>
+
+</section>
+
+<section
+id="reviews">
+
+<h2 class="title">
+Customer Reviews
+</h2>
+
+<div class="review-card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Best biryani in town.
+</p>
+
+<h4>
+Rahul
+</h4>
+
+</div>
+
+<div class="review-card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Excellent family restaurant.
+</p>
+
+<h4>
+Suresh
+</h4>
+
+</div>
+<div class="review-card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Excellent family restaurant.
+</p>
+
+<h4>
+Suresh
+</h4>
+
+</div>
+<div class="review-card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Best biryani in town.
+</p>
+
+<h4>
+Rahul
+</h4>
+
+</div>
+<div class="review-card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+Best biryani in town.
+</p>
+
+<h4>
+Rahul
+</h4>
+
+</div>
+
+</section>
+
+<section
+id="contact">
+
+<h2 class="title">
+Contact Us
+</h2>
+
+<p>
+📞 8184894591
+</p>
+
+<p>
+📍 Line Kothuru Village,
+Yelamanchili Mandal,
+Anakapalli,
+531055
+</p>
+
+<iframe
+src="https://maps.google.com/maps?q=Line%20Kothuru%20Village%20Yelamanchili%20Mandal%20Anakapalli&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+<div id="cartSidebar">
+
+<h2>
+Your Cart
+</h2>
+
+<div id="cartItems">
+</div>
+
+<h3>
+
+Total ₹
+
+<span id="total">
+0
+</span>
+
+</h3>
+
+<button
+onclick="checkout()">
+
+Order on WhatsApp
+
+</button>
+
+</div>
+
+<a
+href="https://wa.me/918184894591"
+class="whatsapp">
+
+💬
+
+</a>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
